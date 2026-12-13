@@ -48,7 +48,7 @@ export const coffees = [
 
 // Offers: the top strip, the pop-up, the offers section and the order form all use these.
 // They show in the preview only. Set offersLive to true once you are happy with the amounts.
-export const offersLive = false;
+export const offersLive = true;
 export const offers = {
   first: { percent: 10 }, // first order
   packs: { percent: 15, min: 3 }, // this many packs or more
