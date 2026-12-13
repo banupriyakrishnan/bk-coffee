@@ -20,7 +20,7 @@ export const founder = {
 };
 
 // Set to false once the prices below are yours.
-export const samplePrices = true;
+export const samplePrices = false;
 
 export const coffees = [
   {
